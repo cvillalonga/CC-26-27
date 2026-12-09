@@ -14,7 +14,7 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | B. R. DANIEL | <!--enlace-->                                                           |
 | B. A. AARON | <!--enlace-->                                                           |
 | C. L. ANDRES | <!--enlace-->                                                           |
-| E. G. MOUAD | <!--enlace-->                                                           |
+| E. G. MOUAD | [<!--enlace-->](https://github.com/elgmouad/Event-Ticketing/tree/milestone/m3-infrastructure)                                                           |
 | E. M. MOHAMED YASSINE | <!--enlace-->                                                           |
 | E. M. RICARDO ANDRES | <!--enlace-->                                                           |
 | E. R. ANDRÉS LEONARDO | <!--enlace-->                                                           |
