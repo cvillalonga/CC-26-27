@@ -44,7 +44,7 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | S. C. NATALIA | <!--enlace-->                                                           |
 | S. O. DANIEL | <!--enlace-->                                                           |
 | S. H. DARLIGE JACQUES | <!--enlace-->                                                           |
-| T. C. JOSE JAVIER | <!--enlace-->                                                           |
+| T. C. JOSE JAVIER | https://github.com/jjtcUGR/simracing-telemetry |
 | T. L. CARLOS | <!--enlace-->                                                           |
 | T. R. IVAN ANDRES | <!--enlace-->                                                           |
 | V. A. EDGAR CAMILO | <!--enlace-->                                                           |
