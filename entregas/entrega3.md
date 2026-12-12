@@ -12,7 +12,7 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | A. S. MATHEUS | <!--enlace-->                                                           |
 | B. G. OIER | <!--enlace-->                                                           |
 | B. R. DANIEL | <!--enlace-->                                                           |
-| B. A. AARON | <!--enlace-->                                                           |
+| B. A. AARON | [enlace hito 3](https://github.com/aaronblanco/cc-turnos-cprl)            |
 | C. L. ANDRES | <!--enlace-->                                                           |
 | E. G. MOUAD | <!--enlace-->                                                           |
 | E. M. MOHAMED YASSINE | <!--enlace-->                                                           |
