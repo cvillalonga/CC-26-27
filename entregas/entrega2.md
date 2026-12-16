@@ -50,4 +50,4 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | W. G. N. JOSE CARLOS | <!--enlace-->                                                           |
 | E. M. MOHAMED YASSINE | <!--enlace-->                                                           |
 | S. O. DANIEL | <!--enlace-->                                                           |
-| E. A. HAITAM | https://github.com/Haitaam/voltshare                                                           |
+| E. A. HAITAM | <!--enlace-->                                                           |
