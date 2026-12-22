@@ -51,7 +51,7 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | --- | --- |
 | A. B. MUSTAFA SAADFADHIL | <!--enlace-->                                                           |
 | L. C. DANIEL | <!--enlace-->                                                           |
-| R. C. PABLO | [<!--enlace-->  ](https://github.com/pablo200323/cloud-computing)                                                         |
+| R. C. PABLO | https://github.com/pablo200323/cloud-computing                                                     |
 | S. H. DARLIGE JACQUES | <!--enlace-->                                                           |
 | T. C. JOSE JAVIER | <!--enlace-->                                                           |
 | T. R. IVAN ANDRES | <!--enlace-->                                                           |
