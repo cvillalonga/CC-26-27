@@ -17,7 +17,7 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | E. G. MOUAD | <!--enlace-->                                                           |
 | E. M. MOHAMED YASSINE | <!--enlace-->                                                           |
 | E. M. RICARDO ANDRES | <!--enlace-->                                                           |
-| E. R. ANDRÉS LEONARDO | <!--enlace-->                                                           |
+| E. R. ANDRÉS LEONARDO | [CloudData v1.0.0](https://github.com/andrespitia/CloudData/releases/tag/v1.0.0)                                                           |
 | G. G. ANDRES | <!--enlace-->                                                           |
 | G. L. FELIPE | <!--enlace-->                                                           |
 | G. S. PABLO | <!--enlace-->                                                           |
