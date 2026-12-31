@@ -42,7 +42,7 @@ Modifica solo la línea que contenga las iniciales de tus apellidos y tu nombre.
 | R. A. YADIRA | <!--enlace-->                                                           |
 | R. D. JOSÉ | <!--enlace-->                                                           |
 | S. EL HALOUI | <!--enlace-->                                                           |
-| S. C. NATALIA | <!--enlace-->                                                           |
+| S. C. NATALIA | [GitHub Natalia Serrano Cerceda](https://github.com/ntsec7/Cloud_Computing_Practicas)                                                           |
 | S. O. DANIEL | <!--enlace-->                                                           |
 | S. H. DARLIGE JACQUES | <!--enlace-->                                                           |
 | T. C. JOSE JAVIER | <!--enlace-->                                                           |
